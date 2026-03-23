@@ -1,0 +1,99 @@
+<html>
+
+	<head>
+		<script>
+			function calu(){
+				setInterval(() => {
+					var PW = document.getElementById("pixel_w").value;
+					var PH = document.getElementById("pixel_h").value;
+					var RW = document.getElementById("res_w").value;
+					var RH = document.getElementById("res_h").value;
+					var L = document.getElementById("Lns").value;
+					var SW = 0;
+					var SH = 0;
+
+					var sw = PW*RW/1000;
+					var sh = PH*RH/1000;
+					document.getElementById("Senser_W").value = sw;
+					document.getElementById("Senser_H").value = sh;
+				}, 1000);
+
+			}
+		</script>
+		<style>
+			input{
+				width:100px;
+			}
+			td{
+				text-align: left;
+			}
+		</style>
+
+	</head>
+	<body onload="calu()">
+	<table>
+		<tr>
+			<td colspan="3" style="text-align:center">
+				Pixel size :
+			</td>
+			
+		</tr>
+		<tr>
+			<td>
+				w =  <input id="pixel_w"> um
+			</td>
+			<td>
+				 x h =
+			</td>
+			<td>
+				<input id="pixel_h"> um
+			</td>
+		</tr>
+		<tr>
+			<td colspan="3" style="text-align:center">
+				Resolution
+			</td>
+			
+		</tr>
+		<tr>
+			<td>
+				w = <input id="res_w">
+			</td>
+			<td>
+				x h =
+			</td>
+			<td>
+				<input id="res_h">
+			</td>
+
+		</tr>
+		<tr>
+			<td>
+				Lens size : 
+			</td>
+			<td>
+				<input id="Lns"><br/>
+			</td>
+			
+		</tr>
+		<tr>
+			<td colspan="3" style="text-align:center">
+				Senser size
+			</td>
+
+		</tr>
+		<tr>
+			<td>
+				W =  <input id="Senser_W"> mm
+			</td>
+			<td>
+				x H =
+			</td>
+			<td>
+				<input id="Senser_H"> mm
+			</td>
+			
+		</tr>
+	</table>
+	</body>
+</html>
